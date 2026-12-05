@@ -2,7 +2,7 @@
 
 # Portgiga (PTG)
 
-Uma moeda experimental feita em casa, minerada por placas **ESP32**, celulares e PCs. O símbolo é o pau-brasil.
+Moeda brasileira minerável, de código aberto, minerada por placas **ESP32**, celulares e PCs. O símbolo é o pau-brasil.
 
 > **PTG é uma moeda de valor próprio e ninguém promete lucro.** É um projeto de hobby, aprendizado e comunidade.
 
